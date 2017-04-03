@@ -15,9 +15,9 @@
 
 **6.** Quais métodos de pagamento estão disponíveis para os clientes?
 
-**7**Algum desses métodos oferece vantagem pro cliente (como algum desconto)? **Caso Sim:** qual?
+**7** Algum desses métodos oferece vantagem pro cliente (como algum desconto)? **Caso Sim:** qual?
 
-**8.**Existe algum método para obter a opinião dos clientes a respeito do negócio?
+**8.** Existe algum método para obter a opinião dos clientes a respeito do negócio?
 
 **9.** Existe alguma forma de monitorar e gerenciar o estoque?
 **Caso Sim:**
@@ -25,7 +25,7 @@
 **Caso Não:**
 É interessante para o negócio que o estoque seja integrado às vendas pelo sistema,deixando apenas o fluxo da cozinha para ser realizado manualmente?
 
-**10.**Como é feito o gerenciamento financeiro ?
+**10.** Como é feito o gerenciamento financeiro ?
 
 **11.** Há necessidade de que o sistema faça o balanço financeiro?
 **Caso sim:**
