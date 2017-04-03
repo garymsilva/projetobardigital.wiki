@@ -1,0 +1,109 @@
+* Documento de Requisitos
+*Projeto:* Plataforma de atendimento em bares e restaurantes.  
+
+*Registro de alterações*
+
+|Versão | Responsável | Data | Alterações  
+|1.2 | Gary M. Silva e José Guilherme S. Lima | 02/04/2017 | - Adicionados novos Requisitos de Negócio (RN04, RN05, RN06, RN07, RN08); - Prioridades definidas com o método Moscow; - Descrição do escopo das RNF05 e RNF07. |
+
+** 1. Introdução
+
+Este documento apresenta os requisitos de usuário da “plataforma de atendimento em bares e restaurantes” e está organizado da seguinte forma: a seção 2 contém uma descrição do propósito do sistema; a seção 3 apresenta uma descrição do minimundo apresentando o problema; e a seção 4 apresenta a lista de requisitos de usuário levantados junto ao cliente.
+
+** 2. Descrição do Propósito do Sistema
+
+O sistema é uma plataforma para atendimento de clientes de estabelecimentos nos quais há a necessidade da utilização de cardápios, como bares, restaurantes e lanchonetes. O sistema tem como propósito otimizar o atendimento nesses estabelecimentos, permitindo que os garçons possam atender os pedidos mais rapidamente, além de permitir que o usuário faça o pagamento sem precisar de um caixa.
+
+** 3. Descrição do Minimundo
+
+Há duas formas de acessar a plataforma, uma com o foco no cliente e outra com o foco no estabelecimento.
+
+*** Visão de Cliente
+
+O acesso à plataforma, nesse caso, será via smartphones e tablets, através de um aplicativo mobile. Ao abrir a aplicação pela primeira vez, o usuário terá a opção de fazer cadastro no sistema ou fazer login diretamente. Caso não seja cadastrado, irá para a página de cadastro, onde fornecerá o seu nome completo, CPF, e-mail e data de nascimento. Depois de cadastrado, o usuário poderá editar suas informações de conta e adicionar um cartão de crédito para fazer pagamentos via aplicação ao clicar no botão no canto superior esquerdo da tela, que mostrará o menu do aplicativo, e escolher a opção “Meus Cartões”. Lá o cliente deverá fornecer os dados sobre o cartão que deseja cadastrar, sendo eles o número do cartão, validade, nome do titular e código de segurança.
+
+O cliente já cadastrado, ao fazer o login, terá acesso a uma lista com todos os bares e restaurantes cadastrados no sistema. Ao clicar em um deles poderá ver sua avaliação, de 0 a 5 estrelas, descrição do estabelecimento, cardápio e fotos do local. O cliente também poderá visualizar em um mapa sua localização e os estabelecimentos ao seu redor, e terá a opção de visualizar o caminho que deverá seguir para chegar até um bar ou restaurante de sua escolha.
+
+*Pedidos Através do Aplicativo:*
+
+Caso esteja em um estabelecimento cadastrado no sistema, o cliente poderá ter acesso à plataforma de atendimento virtual ao fazer a leitura de um QR Code, que se disponibilizará em cima de uma das mesas do recinto, através do aplicativo. Se ele for o primeiro da mesa, se tornará administrador da mesma, ou seja, todos os clientes que repetirem o processo de sincronização com o estabelecimento através daquela mesa enviarão uma solicitação de permissão para o administrador.
+
+Após a sincronização, o usuário visualizará o cardápio do estabelecimento, dessa vez com o preço, dividido em diversas categorias (categorias definidas pelo estabelecimento), também terá a opção de filtrar ou buscar um produto. Ao clicar em um produto, poderá ver os ingredientes que o compõe e o tempo de espera médio para a sua chegada. Se quiser fazer o pedido do produto, poderá clicar no “sino” ao lado de seu nome, e escolher quais os membros da mesa farão o consumo do mesmo para facilitar na divisão do pagamento.
+
+Depois de confirmar o pedido, o usuário poderá acessar a opção “comanda”, onde além de visualizar tudo que está sendo gasto na mesa em grupo e individualmente, poderá também ter acesso aos pedidos que ainda não foram entregues e seus status. Caso estejam com o status de coloração amarela, eles ainda não foram atendidos pelo garçom ou pela cozinha, o que quer dizer que o pedido ainda pode ser cancelado diretamente pelo aplicativo. Caso estejam com o status de coloração verde, o pedido já foi atendido pelo garçom ou pela cozinha, o que quer dizer que o cancelamento só poderá ser feito pessoalmente com um dos funcionários do local. 
+
+Ainda na “comanda”, o usuário poderá fazer o pagamento da conta clicando na opção “pagamento”, onde terá a opção de escolher se pagará pelo aplicativo ou em dinheiro no caixa do estabelecimento. O valor a pagar será dividido de acordo com o que foi definido durante cada pedido realizado (pedido para todos ou pedidos individuais), mostrando na tela o que cada usuário da mesa deverá pagar e também o valor total, incluindo os 10% do garçom. Caso o usuário não deseje incluir a taxa no pagamento, deverá finalizar o atendimento pessoalmente junto ao caixa.
+
+*** Visão de Estabelecimento
+	
+O acesso à plataforma, nesse caso, será através de um sistema instalado em desktop com sistema operacional Windows. O cliente fará o seu cadastro no site, informando o nome do estabelecimento, nome fantasia, CNPJ, e-mail e telefone para contato, e fará o download do instalador do software para gerenciamento e atendimento dos seus clientes.
+
+O usuário instalará o sistema e fará o login na aplicação através do seu nome de login, ou e-mail, e senha, e então escolherá com qual tipo de usuário deseja utilizar o sistema, administrador ou funcionário. Cada modo terá serviços e funções específicas. O sistema é dividido dessa forma para proteger as informações confidenciais do estabelecimento, e dar mais segurança ao administrador.
+
+**** Modo Administrador
+
+Esse é o modo gerencial do sistema,. Ao acessá-lo, o usuário visualizará um menu com as funções disponíveis no modo, sendo elas Estoque, Cardápio e Relatórios. Também poderá optar por “Visualizar Estabelecimento”, onde poderá editar as informações que ficarão visíveis aos “usuários clientes”, como fotos e descrição do local. Também poderá visualizar as avaliações e comentários sobre o seu estabelecimento.
+
+*Opção “Estoque”:*
+
+Ao clicar na opção “Estoque”, o usuário terá acesso a todos os produtos que comprou e tem disponível nesse momento, podendo adicionar mais produtos ou editá-los. Cada produto deverá ser registrado com nome, preço de compra, quantidade e validade. Após adicionado o produto, ele receberá um ID automático para o gerenciamento de dados.
+
+*Opção  “Cardápio”:*
+	
+Ao clicar na opção “Cardápio”, o usuário terá acesso ao cardápio que será disponibilizado para os seus clientes no aplicativo mobile. Ele poderá adicionar novos produtos, que, nesse caso, deverão ser registrados com nome, categoria, preço, ingredientes (descrito pelo usuário), e sua relação com o estoque. A relação com o estoque é uma funcionalidade do sistema que torna a saída de produtos do estoque mais dinâmica, sem que o usuário tenha que ficar removendo manualmente todos os produtos que são vendidos. Assim, um produto específico pode se relacionar com um ou mais itens  armazenados em estoque, que serão removidos instantaneamente quando o produto for vendido.
+
+*Opção “Relatórios”:*
+	
+Ao clicar na opção “Relatórios”, o usuário terá acesso ao seu balanço financeiro (relação de entrada e saída de mercadorias), produtos mais vendidos, horários e dias de maior atendimento, relatório de atendimento de cada garçom (quanto que cada um arrecadou) e gráficos para ajudá-lo na administração do estabelecimento.
+
+**** Modo Funcionário
+
+Esse é o modo operacional do sistema. Ao acessá-lo, o usuário poderá transitar entre as funcionalidades do modo de “atendimento” e do modo de “cozinha”. O modo cozinha é basicamente uma extensão do “Estoque” (modo administrador), onde será possível fazer a remoção manual de alguns itens que não são relacionados diretamente com o cardápio, como pacotes grandes de carne, que podem ser usados para diversos pratos diferentes.
+
+No modo “Atendimento”, o usuário visualizará um “quadro de mesas”, onde poderá definir a quantidade de mesas que estarão disponíveis para os clientes no aplicativo e atender os pedidos que serão mostrados de forma dinâmica e prática. Ao clicar em uma das mesas, terá acesso a comanda do cliente, onde poderá ver o total comprado por cada um e finalizar um atendimento.
+
+** 4. Requisitos de Usuário
+
+Tomando por base o contexto do sistema, foram identificados os seguintes requisitos de usuário:
+
+*** Requisitos Funcionais
+
+|Identificador|Descrição|Prioridade|Depende de|
+|RF01|Eu, como administrador, quero ter o controle financeiro do negócio. Por meio de relatórios de fluxo de caixa, faturamento, custos, gastos e etc.|Must.|RF14, RF02, RF03|
+|RF02|Eu, como administrador, quero ter o controle do estoque do estabelecimento. Podendo registrar compras e retirar itens manualmente.|Must.||
+|RF03|Eu, como administrador, quero que as vendas sejam relacionadas ao estoque, de modo que os itens vendidos sejam removidos automaticamente.|Should.|RF02, RF12.|
+|RF04|Eu, como administrador, quero ter acesso a informações sobre o desempenho e rendimento dos meus funcionários.|Could.|RF15, RF05.|
+|RF05|Eu, como atendente, quero poder monitorar os clientes sob minha responsabilidade.|Could.|RF15, RF12.|
+|RF06|Eu, como atendente, quero ter acesso ao tempo que cada cliente aguarda pelos pedidos.|Could.|RF15, RF12, RN02.|
+|RF07|Eu, como caixa, quero controle sobre a comanda dos clientes, podendo acessar o total, remover itens, conceder descontos e finalizar o atendimento.|Should.|RF14.|
+|RF08|Eu, como cliente, quero ter acesso à lista de estabelecimentos cadastrados no aplicativo.|Could.||
+|RF09|Eu, como cliente, quero poder visualizar os estabelecimentos cadastrados no aplicativo em um mapa.|Could.||
+|RF10|Eu, como cliente, quero ver avaliações de outros clientes e poder avaliar os estabelecimentos.|Could.||
+|RF11|Eu, como cliente, quero ver informações detalhadas dos estabelecimentos, como telefone, horário de funcionamento, fotos do local, etc.|Could.||
+|RF12|Eu, como cliente, quero ver o cardápio do estabelecimento e fazer pedidos via aplicativo.|Could.|RF03.|
+|RF13|Eu, como cliente, quero ter acesso à minha comanda para controlar o meu consumo.|Could.|RF13.|
+|RF14|Eu, como cliente, quero poder pagar a minha conta através do aplicativo.|Could.|RF12, RF13, RN01.|
+|RF15|Eu, como administrador, quero poder registrar meus funcionários.|Could.||
+
+*** Regras de Negócio
+
+|Identificador|Descrição|Prioridade|Depende de|
+|RN01|Os clientes podem fazer o pagamento em dinheiro ou em cartão de crédito ou débito.|Must.||
+|RN02|Os clientes que esperam a mais tempo pelo pedido tem prioridade no atendimento.|Should.||
+|RN03|Os clientes têm o direito de escolher pagar ou não a taxa de serviço.|Must.||
+|RN04|Os clientes só podem cancelar um pedido enquanto eles ainda não foram enviados até a mesa.|Must.||
+|RN05|Cada mesa deve conter pelo menos uma comanda para o monitoramento dos pedidos.|Must.||
+|RN06|Todo o produto que é vendido deve ser registrado para o gerenciamento das vendas.|Should.||
+|RN07|As comandas podem ser individuais ou por grupo.|Could.||
+|RN08|O cardápio deve mostrar os ingredientes básicos contidos em cada prato.|Could.||
+
+*** Requisitos Não Funcionais
+
+|Identificador|Descrição|Categoria|Escopo|Prioridade|
+|RNF01|O sistema deve estar sempre disponível para os usuários.|Disponibilidade.|24 horas por dia.|Must.|
+|RNF02|O sistema consistirá em uma plataforma mobile e uma plataforma desktop.|Interoperabilidade.||Must.|
+|RNF03|O aplicativo estará disponível para android, iOS e Windows Mobile.|Portabilidade||Must.|
+|RNF04|Os pedidos feitos pelo aplicativo devem ser comunicados ao estabelecimento o mais rápido possível.|Eficiência em relação ao tempo.|Menos de 1 segundo.|Must.|
+|RNF05|O sistema deve possuir uma interface bonita e intuitiva.|Atratividade e facilidade de operação.|Os botões devem ter símbolos que sejam intuitivos.|Could.|
+|RNF06|O software desktop deve funcionar em Windows.|Portabilidade.||Must.|
+|RNF07|Todos os usuários devem ter uma forma segura de acessar o sistema.|Segurança de acesso.|Cada usuário deve ser protegido por Login e Senha.|Must.|
