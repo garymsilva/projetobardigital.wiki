@@ -1,0 +1,15 @@
+h1. Casos de uso
+
+h2. Cadastro cliente
+
+|Novo cadastro|||
+|Excluir cadastro|||
+
+h2. Pedidos
+
+|Fluxo normal||Descrição|
+|Novo pedido (cliente)||1. Cliente seleciona item no cardápio;<br/> 2. Sistema exibe detalhamento do item;<br/> 3. Cliente informa quantidade do item;<br/> 4. Sistema exibe valor total do pedido;<br/> 5. Cliente marca outros clientes que irão dividir o item;<br/> 6. Cliente confirma o pedido;<br/> 7. Sistema notifica garçom sobre novo pedido em uma mesa.|
+|Novo pedido (garçom)|||
+|Cancelar pedido (cliente)|||
+|Cancelar pedido (garçom)|||
+|Atender pedido (garçom)|||
