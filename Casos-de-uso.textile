@@ -4,7 +4,7 @@ h2. Atendimentos
 
 |*Fluxo normal*|*Descrição*|
 |Iniciar atendimento||
-|Finalizar atendimento|1. |
+|Finalizar atendimento||
 
 h2. Pedidos
 
