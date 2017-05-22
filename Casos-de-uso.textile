@@ -1,15 +1,23 @@
 h1. Casos de uso
 
-h2. Cadastro cliente
+h2. Atendimentos
 
-|Novo cadastro|||
-|Excluir cadastro|||
+|*Fluxo normal*|*Descrição*|
+|Iniciar atendimento||
+|Finalizar atendimento|1. |
 
 h2. Pedidos
 
-|Fluxo normal||Descrição|
-|Novo pedido (cliente)||1. Cliente seleciona item no cardápio;<br/> 2. Sistema exibe detalhamento do item;<br/> 3. Cliente informa quantidade do item;<br/> 4. Sistema exibe valor total do pedido;<br/> 5. Cliente marca outros clientes que irão dividir o item;<br/> 6. Cliente confirma o pedido;<br/> 7. Sistema notifica garçom sobre novo pedido em uma mesa.|
-|Novo pedido (garçom)|||
-|Cancelar pedido (cliente)|||
-|Cancelar pedido (garçom)|||
-|Atender pedido (garçom)|||
+|*Fluxo normal*|*Descrição*|
+|Novo pedido|1. Usuário seleciona mesa ativa (somente garçom);<br/> 2. Usuário seleciona item no cardápio;<br/> 3. Sistema exibe detalhamento do item (somente cliente);<br/> 4. Usuário informa a quantidade;<br/> 5. Sistema exibe valor total do pedido;<br/> 6. Usuário informa outros clientes que irão dividir o item (somente cliente);<br/> 7. Usuário confirma o pedido;<br/> 8. Sistema notifica garçom sobre novo pedido em uma mesa.|
+|Cancelar pedido|1. Usuário seleciona mesa ativa (somente garçom);<br/> 2. Usuário seleciona pedido na lista de pendentes;<br/> 3. Usuário solicita cancelamento do pedido;*[Exceção]*<br/> 4. Usuário confirma cancelamento do pedido;<br/>Se cancelamento foi feito por garçom:<br/> 5. Sistema notifica cliente sobre cancelamento do pedido.|
+
+h2. Relatórios
+
+|*Fluxo normal*|*Descrição*|
+
+h2. Gerenciar caixa
+
+|*Fluxo normal*|*Descrição*|
+|Abrir||
+|Fechar||
