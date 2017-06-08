@@ -5,6 +5,12 @@ h2. Subsistemas
 h2. Subsistema ControleEstoque
 !https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleEstoque.jpg!
 
+ |Subsistema|ControleEstoque||||
+ |Caso de Uso|Ações Possíveis|Observações|Requisitos|Classe|
+ |Cadastrar Item em Estoque| I,A,E,C| [I] Informar: Nome, quantidade, validade, Categoriaa , <br/>[E] Não é permitido 
+ excluir um item em estoque que tenha itens em cardápio  associados.|||
+ 
+
 h2. Subsistema ControleCardapio
 
 !https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleCard%C3%A1pio.jpg!
