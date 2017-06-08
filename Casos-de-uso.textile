@@ -1,5 +1,19 @@
 h1. Casos de uso
 
+h2. Subsistemas
+
+h2. Subsistema ControleEstoque
+!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleEstoque.jpg!
+
+h2. Subsistema ControleCardapio
+
+!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleCard%C3%A1pio.jpg!
+
+
+h2. Subsistema AtendimentoCliente
+
+!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistAtendimentoCliente.jpg!
+
 h2. Atendimentos
 
 |*Fluxo normal*|*Descrição*|
