@@ -82,4 +82,11 @@ h3. Fluxo de Eventos Normais
 |Preparar Pedido|||
 |Gerar Relatórios|||
 
+h3. Fluxos de Eventos de Exceção.
+
+|Subsistema|AtendimentoCliente||
+|*Nome do Fluxo*|*Condição de Exceção*|*Descrição*|
+|Cancelar Pedido (Garçom)|5- O cliente não está usando a aplicação móvel|1a- avança para o 7|
+|Cancelar Pedido (Garçom)|6- Cliente recusa cancelamento de pedido|1a- Exibe mensagem de erro, dizendo que cliente nao deseja cancelar o pedido e finaliza fluxo.|
+|Cancelar Pedido (Cliente)|2- Pedido já está em processo de atendimento| 1a- Exibe mensagem de erro, avisando que o pedido ja está sendo atendido e finaliza fluxo.|
 
