@@ -2,7 +2,15 @@ h1. Casos de uso
 
 h2. Subsistemas
 
+!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/sub.jpg!
+
+|Subsistema|Descrição|
+|ControleEstoque|Envolve toda as funcionalidades relacionada ao controle de estoque do do estabelecimento, incluindo inclusão de produtos e novas categorias e remoção de produtos.|
+|ControleCardápio|Envolve toda as funcionalidades relacionadas ao controle de cardápio do estabelecimento, incluindo inclusão de novos produtos, remoção e alteração|
+|AtendimentoCliente|Envolve toda as funcionalidades relacionadas ao atendimento de clientes dos estabelecimentos, incluindo criação de novos pedidos, abertura de atendimentos e pagamento.|
+
 h2. Subsistema ControleEstoque
+
 !https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleEstoque.jpg!
 
 h3. Tabela de Casos de Uso Cadastrais
