@@ -90,3 +90,6 @@ h3. Fluxos de Eventos de Exceção.
 |Cancelar Pedido (Garçom)|6- Cliente recusa cancelamento de pedido|1a- Exibe mensagem de erro, dizendo que cliente nao deseja cancelar o pedido e finaliza fluxo.|
 |Cancelar Pedido (Cliente)|2- Pedido já está em processo de atendimento| 1a- Exibe mensagem de erro, avisando que o pedido ja está sendo atendido e finaliza fluxo.|
 
+h3. Requisitos Relacionados:
+
+h3. Classes Relacionadas:
