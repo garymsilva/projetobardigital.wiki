@@ -54,10 +54,11 @@ h3. Fluxo de Eventos Normais
 2. Garçom solicita cancelamento do pedido;<br/>
 3. Sistema solicita confirmação do cancelamento;<br/>
 4. Garçom confirma o cancelamento do pedido;<br/>
-5. Sistema notifica ao cliente o cancelamento do pedido;<br/>
-6. Sistema remove notificação de pedido daquela mesa.|
+5. Sistema envia solicitação de cancelamento para cliente.[Exceção]<br/>
+6. Cliente confirma cancelamento de pedido; [Exceção]<br/>
+7. Sistema remove notificação de pedido daquela mesa.|
 |Cancelar Pedido (Cliente)|Fazer Pedido (Cliente)|1. Cliente seleciona o pedido a ser cancelado;<br/>
-2. Cliente solicita cancelamento do pedido;<br/>
+2. Cliente solicita cancelamento do pedido[Exceção];<br/>
 3. Sistema solicita confirmação do cancelamento;<br/>
 4. Cliente confirma o cancelamento do pedido;<br/>
 5. Sistema remove notificação de pedido daquela mesa.<br/>|
