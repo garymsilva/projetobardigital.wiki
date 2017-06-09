@@ -4,10 +4,16 @@ h2. Subsistemas
 
 !https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/sub.jpg!
 
-|Subsistema|Descrição|
+|*Subsistema*|*Descrição*|
 |ControleEstoque|Envolve toda as funcionalidades relacionada ao controle de estoque do do estabelecimento, incluindo inclusão de produtos e novas categorias e remoção de produtos.|
 |ControleCardápio|Envolve toda as funcionalidades relacionadas ao controle de cardápio do estabelecimento, incluindo inclusão de novos produtos, remoção e alteração|
 |AtendimentoCliente|Envolve toda as funcionalidades relacionadas ao atendimento de clientes dos estabelecimentos, incluindo criação de novos pedidos, abertura de atendimentos e pagamento.|
+
+|*Atores*|*Descrição*|
+|Cliente|Representa todos os clientes do estabelecimento|
+|Garçom|Representa os funcionários responsáveis pelo atendimento e encerramento de pedidos.|
+|Gerente|Representa o funcionário responsável pela administração do estabelecimento.|
+|Cozinha\Barman|Representa o funcionário responsável pela preparação dos pratos/bebidas.|
 
 h2. Subsistema ControleEstoque
 
