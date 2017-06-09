@@ -93,7 +93,10 @@ h3. Fluxo de Eventos Normais
 2. Cliente Seleciona opção de encerrar atendimento. </br>
 3. |
 |Gerenciar Caixa|||
-|Preparar Pedido|||
+|Preparar Pedido||1. Cozinha/Barman abre o pedido <br/>
+2. Cozinha/Barman coloca o pedido em processo de atendimento <br/>
+3. Cozinha/Barman prepara o pedido<br/>
+4. Garçom leva Pedido até cliente. <br/>|
 |Gerar Relatórios|||
 
 h3. Fluxos de Eventos de Exceção.
