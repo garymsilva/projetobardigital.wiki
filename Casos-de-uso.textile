@@ -15,7 +15,7 @@ h3. Tabela de Casos de Uso Cadastrais
 h3. Tabela de Casos de Uso de Consulta
 
 |Subsistema|ControleEstoque|||
-|Caso de Uso|Observações|Resuisitos|Classe|
+|Caso de Uso|Observações|Requisitos|Classe|
 |Consultar Item em Estoque|A consulta ao estoque poderá ser feita informando uma das seguintes informações: Nome do Item e Categoria||Item em Estoque|
 
 h2. Subsistema ControleCardapio
