@@ -33,6 +33,7 @@ h2. Subsistema AtendimentoCliente <br/>
 !https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistAtendimentoCliente.jpg!
 
 h3. Fluxo de Eventos Normais
+
 |*Fluxo normal*|*Precondição*|*Descrição*|
 |Fazer Pedido (Cliente)||1. Cliente seleciona item no cardápio;<br/>
 2. Sistema exibe detalhamento do item;<br/>
@@ -41,20 +42,26 @@ h3. Fluxo de Eventos Normais
 5. Cliente marca outros clientes que irão dividir o item;<br/>
 6. Cliente confirma o pedido;<br/>
 7. Sistema notifica garçom sobre novo pedido em uma mesa.|
-|Fazer Pedido (Garçom)|||
+|Fazer Pedido (Garçom)||1. Garçom seleciona mesa vazia. <br/>
+2. Garçom solicita adicionar novo pedido <br/>
+3. Sistema exibe cardápio <br/>
+4. Garçom seleciona item em cardápio <br/>
+5. Garço seleciona quantidade de itens <br/>
+6. Sistema solicita confirmação de pedido <br/>
+7. Garçom confirma pedido. <br/>
+8. Sistema Confirma novo pedido.|
 |Cancelar Pedido (Garçom)||1. Garçom seleciona a mesa com notificação de pedido;<br/>
 2. Garçom solicita cancelamento do pedido;<br/>
 3. Sistema solicita confirmação do cancelamento;<br/>
 4. Garçom confirma o cancelamento do pedido;<br/>
 5. Sistema notifica ao cliente o cancelamento do pedido;<br/>
 6. Sistema remove notificação de pedido daquela mesa.|
-|Cancelar Pedido (Cliente)|||1. Cliente seleciona o pedido a ser cancelado;<br/>
+|Cancelar Pedido (Cliente)||1. Cliente seleciona o pedido a ser cancelado;<br/>
 2. Cliente solicita cancelamento do pedido;<br/>
 3. Sistema solicita confirmação do cancelamento;<br/>
 4. Cliente confirma o cancelamento do pedido;<br/>
-5. Sistema remove notificação de pedido daquela mesa.<br/>
-|
-|Atender Pedido|||1. Garçom seleciona a mesa com notificação de pedido;<br/>
+5. Sistema remove notificação de pedido daquela mesa.<br/>|
+|Atender Pedido||1. Garçom seleciona a mesa com notificação de pedido;<br/>
 2. Sistema exibe detalhes do pedido;<br/>
 3. Garçom confirma atendimento do pedido;<br/>
 4. Sistema informa cliente que o pedido está sendo atendido;<br/>
@@ -67,16 +74,3 @@ h3. Fluxo de Eventos Normais
 |Gerar Relatórios||||
 
 
-
-|Novo pedido|1. Usuário seleciona mesa ativa (somente garçom);<br/> 2. Usuário seleciona item no cardápio;<br/> 3. Sistema exibe detalhamento do item (somente cliente);<br/> 4. Usuário informa a quantidade;<br/> 5. Sistema exibe valor total do pedido;<br/> 6. Usuário informa outros clientes que irão dividir o item (somente cliente);<br/> 7. Usuário confirma o pedido;<br/> 8. Sistema notifica garçom sobre novo pedido em uma mesa.|
-|Cancelar pedido|1. Usuário seleciona mesa ativa (somente garçom);<br/> 2. Usuário seleciona pedido na lista de pendentes;<br/> 3. Usuário solicita cancelamento do pedido;*[Exceção]*<br/> 4. Usuário confirma cancelamento do pedido;<br/>Se cancelamento foi feito por garçom:<br/> 5. Sistema notifica cliente sobre cancelamento do pedido.|
-
-h2. Relatórios
-
-|*Fluxo normal*|*Descrição*|
-
-h2. Gerenciar caixa
-
-|*Fluxo normal*|*Descrição*|
-|Abrir||
-|Fechar||
