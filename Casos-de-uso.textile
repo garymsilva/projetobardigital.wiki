@@ -15,33 +15,34 @@ h2. Subsistemas
 |Gerente|Representa o funcionário responsável pela administração do estabelecimento.|
 |Cozinha\Barman|Representa o funcionário responsável pela preparação dos pratos/bebidas.|
 
-h2. Subsistema ControleEstoque
+h2. Casos de Uso Cadastrais
 
-!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleEstoque.jpg!
+!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/Cadastrais.png!
 
 h3. Tabela de Casos de Uso Cadastrais
 
-|Subsistema|ControleEstoque||||
+
 |Caso de Uso|Ações Possíveis|Observações|Requisitos|Classe|
-|Cadastrar Item em Estoque| I,A,E,C| [I] Informar: Nome, quantidade, Categoriaa ||Estabelecimento|
-|Cadastrar Nova Categoria| I, C| Informar: Nome.||Estabelecimento|
+|Controlar Estoque| I,A,E,C| [I] Informar: Nome, quantidade, Categoria <br> Alterar: Cetegoria ||Estabelecimento|
+|Controlar Cardápio|I,A,E,C|[I] Informar: Nome, Descrição, Preço, Categoria, Associação Com Estoque.||Estabelecimento|
+|Controlar Estabelecimento|I,A,E,C|[I] Informar: Nome, Cnpj, Nome Fantasia, Reponsavel, Telefone, Email||Estabelecimento|
+|Controlar Funcionário|I,A,E,C|[I] Nome, CPF, Função, Salário||Estabelecimento|
+|Controlar Mesa|I,E|[I]QR Code, Qtd.Lugares||Estabelecimento, Mesa|
+|Controlar Conta|I,A,E,C|[I] Nome, CPF, Email, Telefone,Endereço||Cliente|
+|Controlar Cartão de Crédito|I,E,C|[I]Codigo de Segurança, Validade, Numero, Nome Responsável, CPF Responsavel||Cliente|
 
 h3. Tabela de Casos de Uso de Consulta
+
+
+
+
 
 |Subsistema|ControleEstoque|||
 |Caso de Uso|Observações|Requisitos|Classe|
 |Consultar Item em Estoque|A consulta ao estoque poderá ser feita informando uma das seguintes informações: Nome do Item e Categoria||Item em Estoque|
+|Cadastrar Item em Cardápio|I,A,E,C|[I] Informar: Nome, Descrição, Preço, Categoria, Associação Com Estoque.||Estabelecimento|
+|
 
-h2. Subsistema ControleCardapio
-
-!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistControleCard%C3%A1pio.jpg!
-
-h3. Casos de Uso Cadastrais
-
-|Subsistema|ControleCardápio||||
-|Caso de Uso|Ações Possíveis|Observações|Requisitos|Classe|
-|Cadastrar Item em Estoque|I,A,E,C|[I] Informar: Nome, Descrição, Preço, Categoria, Associação Com Estoque.||Estabelecimento|
-|Cadastrar Nova Categoria|I,C| [i]Informar: Nome.||Estabelecimento|
 
 h2. Subsistema AtendimentoCliente <br/>
 !https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistAtendimentoCliente.jpg!
