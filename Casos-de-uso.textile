@@ -32,16 +32,9 @@ h3. Tabela de Casos de Uso Cadastrais
 |Controlar Cartão de Crédito|I,E,C|[I]Codigo de Segurança, Validade, Numero, Nome Responsável, CPF Responsavel||Cliente|
 
 h3. Tabela de Casos de Uso de Consulta
-
-
-
-
-
 |Subsistema|ControleEstoque|||
 |Caso de Uso|Observações|Requisitos|Classe|
 |Consultar Item em Estoque|A consulta ao estoque poderá ser feita informando uma das seguintes informações: Nome do Item e Categoria||Item em Estoque|
-|Cadastrar Item em Cardápio|I,A,E,C|[I] Informar: Nome, Descrição, Preço, Categoria, Associação Com Estoque.||Estabelecimento|
-|
 
 
 h2. Subsistema AtendimentoCliente <br/>
