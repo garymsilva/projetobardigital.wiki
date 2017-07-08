@@ -96,10 +96,12 @@ h3. Controlar Pedido
 h3. Controlar Atendimento
 
 |*Fluxo normal*|*Precondição*|*Descrição*|
-|Encerrar Atendimento|Fazer Pedido (Garçom) ou Fazer Pedido (Cliente)|1. Cliente Seleciona a comanda. <br/>
+|Iniciar Atendimento||1.Cliente faz leitura de QR Code em Mesa.|
+|Encerrar Atendimento|Inicar Atendimento|1. Cliente Seleciona a comanda. <br/>
 2. Cliente Seleciona opção de encerrar atendimento. <br/>
 3. Sistema Exibe Valor da Conta <br/>
 4. Cliente Confirma Pagamento da Conta via Cartão de Crédito.<br/>|
+
 
 h3. Controlar Caixa
 
