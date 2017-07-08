@@ -2,12 +2,12 @@ h1. Casos de uso
 
 h2. Subsistemas
 
-!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/sub.jpg!
-
 |*Subsistema*|*Descrição*|
 |ControleEstoque|Envolve toda as funcionalidades relacionada ao controle de estoque do do estabelecimento, incluindo inclusão de produtos e novas categorias e remoção de produtos.|
 |ControleCardápio|Envolve toda as funcionalidades relacionadas ao controle de cardápio do estabelecimento, incluindo inclusão de novos produtos, remoção e alteração|
 |AtendimentoCliente|Envolve toda as funcionalidades relacionadas ao atendimento de clientes dos estabelecimentos, incluindo criação de novos pedidos, abertura de atendimentos e pagamento.|
+|ControleEstabelecimento|Envolve todas as funcionalidades relacionadas ao gerenciamento do estabelecimento.|
+|ControleCliente|Envolve todas as funcionalidades relacionadas ao cadastro e gerenciamento de clientes.|
 
 |*Atores*|*Descrição*|
 |Cliente|Representa todos os clientes do estabelecimento|
@@ -23,24 +23,28 @@ h3. Tabela de Casos de Uso Cadastrais
 
 
 |Caso de Uso|Ações Possíveis|Observações|Requisitos|Classe|
-|Controlar Estoque| I,A,E,C| [I] Informar: Nome, quantidade, Categoria <br> Alterar: Cetegoria ||Estabelecimento|
-|Controlar Cardápio|I,A,E,C|[I] Informar: Nome, Descrição, Preço, Categoria, Associação Com Estoque.||Estabelecimento|
-|Controlar Estabelecimento|I,A,E,C|[I] Informar: Nome, Cnpj, Nome Fantasia, Reponsavel, Telefone, Email||Estabelecimento|
-|Controlar Funcionário|I,A,E,C|[I] Nome, CPF, Função, Salário||Estabelecimento|
-|Controlar Mesa|I,E|[I]QR Code, Qtd.Lugares||Estabelecimento, Mesa|
+|Controlar Estoque| I,A,E,C| [I] Informar: Nome, quantidade, Categoria <br> Alterar: Cetegoria |RF02, RF03|Estabelecimento|
+|Controlar Cardápio|I,A,E,C|[I] Informar: Nome, Descrição, Preço, Categoria, Associação Com Estoque.|RF12|Estabelecimento|
+|Controlar Estabelecimento|I,A,E,C|[I] Informar: Nome, Cnpj, Nome Fantasia, Reponsavel, Telefone, Email|RF01, |Estabelecimento|
+|Controlar Funcionário|I,A,E,C|[I] Nome, CPF, Função, Salário|RF01, RF04|Estabelecimento|
+|Controlar Mesa|I,E|[I]QR Code, Qtd.Lugares|RF07|Estabelecimento, Mesa|
 |Controlar Conta|I,A,E,C|[I] Nome, CPF, Email, Telefone,Endereço||Cliente|
 |Controlar Cartão de Crédito|I,E,C|[I]Codigo de Segurança, Validade, Numero, Nome Responsável, CPF Responsavel||Cliente|
 
 h3. Tabela de Casos de Uso de Consulta
+
 |Subsistema|ControleEstoque|||
 |Caso de Uso|Observações|Requisitos|Classe|
-|Consultar Item em Estoque|A consulta ao estoque poderá ser feita informando uma das seguintes informações: Nome do Item e Categoria||Item em Estoque|
+|Consultar Item em Estoque|A consulta ao estoque poderá ser feita informando uma das seguintes informações: Nome do Item e Categoria|RF02|Item em Estoque|
 
 
-h2. Subsistema AtendimentoCliente <br/>
-!https://github.com/garymsilva/projetobardigital/blob/master/diagramas_casos_uso/SubSistAtendimentoCliente.jpg!
+h2. Casos de Uso
+
+!https://github.com/garymsilva/projetobardigital/blob/master/SubSist.AtendimentoCliente.png!
 
 h3. Fluxo de Eventos Normais
+
+h3. Controlar Pedido
 
 |*Fluxo normal*|*Precondição*|*Descrição*|
 |Fazer Pedido (Cliente)||1. Cliente seleciona item no cardápio;<br/>
@@ -83,15 +87,32 @@ h3. Fluxo de Eventos Normais
 5. Sistema envia solicitação de conclusão de pedido para cliente. <br/>
 6. Cliente confirma conclusão de pedido<br/>
 7. Sistema confirma conclusão de pedido<br/>|
-|Encerrar Atendimento|Fazer Pedido (Garçom) ou Fazer Pedido (Cliente)|1. Cliente Seleciona a comanda. <br/>
-2. Cliente Seleciona opção de encerrar atendimento. </br>
-3. |
-|Gerenciar Caixa|||
 |Preparar Pedido||1. Cozinha/Barman abre o pedido <br/>
 2. Cozinha/Barman coloca o pedido em processo de atendimento <br/>
 3. Cozinha/Barman prepara o pedido<br/>
 4. Garçom leva Pedido até cliente. <br/>|
-|Gerar Relatórios|||
+
+
+h3. Controlar Atendimento
+
+|*Fluxo normal*|*Precondição*|*Descrição*|
+|Encerrar Atendimento|Fazer Pedido (Garçom) ou Fazer Pedido (Cliente)|1. Cliente Seleciona a comanda. <br/>
+2. Cliente Seleciona opção de encerrar atendimento. <br/>
+3. Sistema Exibe Valor da Conta <br/>
+4. Cliente Confirma Pagamento da Conta via Cartão de Crédito.<br/>|
+
+h3. Controlar Caixa
+
+|*Fluxo normal*|*Precondição*|*Descrição*|
+|Receber Pagamento|Fazer Pedido (Garçom) ou Fazer Pedido (Cliente)|1. Cliente Seleciona a Comanda. <br/> 2. Cliente Seleciona opção de encerrar atendimento. <br/> 3. SIstema Exibe Valor da Conta. <br/> 4. Cliente vai até o caixa e faz o pagamento em dinheiro. <br/> 5.Caixa confirma pagamento em dinheiro|
+
+
+
+
+h3. Gerar Relatórios
+
+|*Fluxo normal*|*Precondição*|*Descrição*|
+|Consultar Relatórios||1. Gerente abre menu de relatórios <br/> 2. Sistemas Exibe Relatórios|
 
 h3. Fluxos de Eventos de Exceção.
 
@@ -101,6 +122,6 @@ h3. Fluxos de Eventos de Exceção.
 |Cancelar Pedido (Garçom)|6- Cliente recusa cancelamento de pedido|1a- Exibe mensagem de erro, dizendo que cliente nao deseja cancelar o pedido e finaliza fluxo.|
 |Cancelar Pedido (Cliente)|2- Pedido já está em processo de atendimento| 1a- Exibe mensagem de erro, avisando que o pedido ja está sendo atendido e finaliza fluxo.|
 
-h3. Requisitos Relacionados:
+h3. Requisitos Relacionados: RF01, RF02, RF03, RF04, RF06, RF07, RF11, RF12, RF13, RF14,RF15
 
-h3. Classes Relacionadas:
+h3. Classes Relacionadas: Cliente, Estabelecimento, Mesa, Pedido, Garçom, Item, Atendimento
